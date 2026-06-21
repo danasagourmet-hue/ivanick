@@ -1,0 +1,105 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+}
+
+* {
+  font-family: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif !important;
+}
+
+body {
+  background-color: #030712;
+  color: #f3f4f6;
+  font-family: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif !important;
+  overflow-x: hidden;
+}
+
+/* Global tailwind class overrides to remove stark white borders */
+.border-white\/10 {
+  border-color: rgba(31, 41, 55, 0.25) !important;
+}
+.border-white\/5 {
+  border-color: rgba(31, 41, 55, 0.15) !important;
+}
+
+/* Glassmorphism utility classes */
+.glass-panel {
+  background: rgba(3, 7, 18, 0.6);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border: 1px solid rgba(255, 255, 255, 0.02);
+  box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.4);
+}
+
+.glass-panel-neon-pink {
+  background: rgba(255, 59, 142, 0.03);
+  backdrop-filter: blur(20px);
+  border: 1px solid rgba(255, 59, 142, 0.12);
+  box-shadow: 0 0 20px rgba(255, 59, 142, 0.05);
+}
+
+.glass-panel-neon-blue {
+  background: rgba(59, 130, 246, 0.03);
+  backdrop-filter: blur(20px);
+  border: 1px solid rgba(59, 130, 246, 0.12);
+  box-shadow: 0 0 20px rgba(59, 130, 246, 0.05);
+}
+
+/* Gradients text */
+.text-gradient-pink {
+  background: linear-gradient(135deg, #ffffff 30%, #ff3b8e 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.text-gradient-blue {
+  background: linear-gradient(135deg, #ffffff 30%, #3b82f6 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.text-gradient-combo {
+  background: linear-gradient(135deg, #ff3b8e 0%, #3b82f6 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* Neon glow aura effect */
+.glow-pulse-pink {
+  box-shadow: 0 0 15px rgba(255, 59, 142, 0.3);
+  animation: pulse-pink 2s infinite alternate;
+}
+
+.glow-pulse-blue {
+  box-shadow: 0 0 15px rgba(59, 130, 246, 0.3);
+  animation: pulse-blue 2s infinite alternate;
+}
+
+@keyframes pulse-pink {
+  0% { box-shadow: 0 0 8px rgba(255, 59, 142, 0.2); }
+  100% { box-shadow: 0 0 20px rgba(255, 59, 142, 0.5); }
+}
+
+@keyframes pulse-blue {
+  0% { box-shadow: 0 0 8px rgba(59, 130, 246, 0.2); }
+  100% { box-shadow: 0 0 20px rgba(59, 130, 246, 0.5); }
+}
+
+/* Compact scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #030712;
+}
+::-webkit-scrollbar-thumb {
+  background: #1f2937;
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #374151;
+}
